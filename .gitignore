@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Certificates output
+certificates/
+
+# VS Code settings (optional)
+.vscode/
+
+# Ignore Excel participant data
+participants.xlsx
